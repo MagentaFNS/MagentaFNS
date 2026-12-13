@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" role="img" aria-labelledby="title">
+  <title id="title">Gmail</title>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="900ms" begin="240ms" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" />
+    <g transform="translate(0 0)">
+      <animateTransform attributeName="transform" type="translate" values="0 26;0 -2;0 0" keyTimes="0;0.82;1" dur="980ms" begin="240ms" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1;0.2 0 0.2 1" />
+    <rect x="12" y="6" width="136" height="36" rx="18" fill="#FFFFFF" stroke="#D9DDE3" stroke-width="1" />
+    <path d="M39.5 29.5V19.2l7.5 5.9 7.5-5.9v10.3" fill="none" stroke="#111318" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M39.5 19.2v-1.1c0-1.1 1.2-1.7 2.1-1l5.4 4.2 5.4-4.2c.9-.7 2.1-.1 2.1 1v1.1" fill="none" stroke="#111318" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="98" y="29.5" fill="#111318" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="0.1">Gmail</text>
+    </g>
+  </g>
+</svg>
